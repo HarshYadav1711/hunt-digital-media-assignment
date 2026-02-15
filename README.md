@@ -1,5 +1,6 @@
-# Hunt Digital Media – Internship Assignment
-## Software Development Engineering (Web)
+﻿# Hunt Digital Media – Internship Assignment
+
+# Software Development Engineering (Web)
 
 This repository contains the completed internship assignment for the Software Development Engineering (Web) role at Hunt Digital Media.
 
@@ -21,13 +22,21 @@ The focus of this submission is correctness, clarity, and real-world debugging r
 ---
 
 ## Project Structure
+
 hunt-digital-media-assignment/
+
 │
+
 ├── backend-laravel/ # Laravel application
+
 ├── selenium-automation/ # Selenium login automation
+
 ├── database/ # SQL dump
+
 ├── screenshots/ # Execution proof
+
 ├── FINAL_REPORT.pdf # Final submission report
+
 └── README.md
 
 
@@ -36,6 +45,7 @@ hunt-digital-media-assignment/
 ## Backend (Laravel)
 
 The Laravel application handles:
+
 - Domain-based routing
 - Login page rendering
 - Calendar UI rendering
@@ -50,6 +60,7 @@ A Vuexy template was initially provided and later replaced with a functional cal
 The `/calendar` route displays an interactive monthly calendar implemented using FullCalendar.
 
 This confirms:
+
 - Correct Laravel routing
 - Proper Blade view rendering
 - Frontend JavaScript execution
@@ -59,6 +70,7 @@ This confirms:
 ## Selenium Automation
 
 A Selenium script automates the login process by:
+
 - Opening the login page
 - Locating input fields
 - Entering credentials
