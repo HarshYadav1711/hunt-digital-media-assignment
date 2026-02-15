@@ -88,3 +88,15 @@ Explicit waits are used to ensure stability on dynamic content.
 - Structuring a full-stack project professionally
 
 ---
+
+### How to Run
+1. Clone the repo
+2. for Backend:
+   cd backend-laravel
+   composer install
+   cp .env.example .env
+   php artisan serve --host=da.adlynk.in --port=8000
+3. for Selenium:
+   cd selenium-automation
+   pip install -r requirements.txt
+   python login_automation.py
