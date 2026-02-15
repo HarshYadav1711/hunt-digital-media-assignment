@@ -1,0 +1,12 @@
+# Laravel
+backend-laravel/.env
+backend-laravel/vendor/
+backend-laravel/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
